@@ -106,6 +106,24 @@
       "link": "https://towardsdatascience.com/what-ai-agents-speed-up-in-phd-research-and-what-they-cant/",
       "status": "posted",
       "linkedin_id": "urn:li:share:7529293555312467968"
+    },
+    "2d6f16bb70": {
+      "title": "How AI Changes the Four Types of Analytics for Data Scientists",
+      "text": "What happens to traditional analytics when AI agents start handling execution?\n\nA recent article on Towards Data Science suggests treating AI agents as junior teammates. This shift allows data scientists to move up the abstraction ladder. Instead of focusing only on standard execution, the role moves toward owning problem framing, model evaluation, and business partnership.\n\nWhy it matters: As data science students, our core value will increasingly depend on how well we frame business problems and evaluate models, rather than just writing code.\n\nWhat I want to explore next: How to build stronger problem-framing and model evaluation skills alongside my current technical coursework.\n\nDo you view AI agents more as simple tools or as junior teammates?\n\n#DataScience #Analytics #AI",
+      "link": "https://towardsdatascience.com/how-ai-changes-the-four-types-of-analytics-for-data-scientists/",
+      "status": "pending"
+    },
+    "448ebab500": {
+      "title": "Five Guardrails That Limit the Damage an AI Agent Can Do",
+      "text": "Five guardrails can run through a pytest suite in just 0.68 seconds to keep an AI agent safe.\n\nA recent post on Towards Data Science breaks down five practical ways to limit the damage an AI agent can do. The author outlines using strict Pydantic arguments, a tool allowlist, read-only SQLite, a step cap, and confirmed writes. All five guardrails were verified using five pytest tests in under a second.\n\nWhy it matters: Understanding basic execution limits helps us design safer systems that do not wipe databases or loop endlessly.\n\nWhat I want to explore next: How strict Pydantic arguments work to control what data an agent receives.\n\nWhich of these guardrails do you consider most essential when designing agents?\n\n#DataScience #Python #AIAgents",
+      "link": "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/",
+      "status": "pending"
+    },
+    "78b77c87e8": {
+      "title": "Neurosymbolic Agents Explained, With a Z3 Example in Python",
+      "text": "Air Canada’s chatbot case is a clear reminder of what happens when AI lacks strict logic rules.\n\nA recent overview of neurosymbolic agents examined frameworks like Logic-LM, Agent-C, and Amazon's checks. The core finding is that while the underlying logic solver is sound, the initial step of translating natural English into formal logic is not. \n\nWhy it matters: Pairing language models with symbolic solvers like Z3 in Python can improve reliability, but our pipeline is still vulnerable if the natural-language translation fails.\n\nWhat I want to explore next: How researchers plan to make the English-to-logic translation step more reliable.\n\nHave you explored neurosymbolic setups like Logic-LM or Agent-C in your own projects?\n\n#DataScience #NeurosymbolicAI #MachineLearning",
+      "link": "https://towardsdatascience.com/neurosymbolic-agents-explained-with-a-z3-example-in-python/",
+      "status": "pending"
     }
   }
 }
