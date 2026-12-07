@@ -124,6 +124,24 @@
       "text": "Air Canada’s chatbot case is a clear reminder of what happens when AI lacks strict logic rules.\n\nA recent overview of neurosymbolic agents examined frameworks like Logic-LM, Agent-C, and Amazon's checks. The core finding is that while the underlying logic solver is sound, the initial step of translating natural English into formal logic is not. \n\nWhy it matters: Pairing language models with symbolic solvers like Z3 in Python can improve reliability, but our pipeline is still vulnerable if the natural-language translation fails.\n\nWhat I want to explore next: How researchers plan to make the English-to-logic translation step more reliable.\n\nHave you explored neurosymbolic setups like Logic-LM or Agent-C in your own projects?\n\n#DataScience #NeurosymbolicAI #MachineLearning",
       "link": "https://towardsdatascience.com/neurosymbolic-agents-explained-with-a-z3-example-in-python/",
       "status": "pending"
+    },
+    "f9a15e2c2f": {
+      "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "text": "What happens when an AI agent's conversation gets too long to track?\n\nA recent article on Towards Data Science explains how AI agents keep track of long conversations using the OpenAI API. It compares two main strategies for managing conversation history when it grows too large: trimming past context versus summarizing it. The guide breaks down how both methods work using hands-on Python code.\n\nWhy it matters: Managing context limits effectively is essential for keeping agentic applications efficient without losing critical conversation history.\n\nWhat I want to explore next: Comparing the trade-offs in Python code between dropping older chat messages and compressing them into summaries.\n\nWhich memory strategy do you usually prefer when working with conversational APIs?\n\n#DataScience #Python #ArtificialIntelligence",
+      "link": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+      "status": "pending"
+    },
+    "07bec36c32": {
+      "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+      "text": "Why start a 24-day enterprise RAG guide with simple keyword search?\n\nA Towards Data Science post outlines a 24-day calendar for AI engineers to shape complete pipelines. The framework covers parsing, retrieval, validated generation, and controlled agents. Even with advanced topics included, the series begins by making the case for traditional keyword search.\n\nWhy it matters: Learning the fundamentals of retrieval helps build a solid foundation before moving to complex generation pipeline designs.\n\nWhat I want to explore next: How controlled agents handle validated generation in a pipeline.\n\nDo you usually keep keyword search in your retrieval setups, or move straight to newer methods?\n\n#DataScience #MachineLearning #AI",
+      "link": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+      "status": "pending"
+    },
+    "e54ecfe72f": {
+      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "text": "How do platform teams move AI projects past the proof-of-concept stage?\n\nI recently read a guide on 6 enterprise AI architecture patterns built for production systems. It explains how LiteLLM failover handles system reliability, how MCP tool catalogs manage resources, and how OPA Rego rules enforce governance. Together, these components help platform teams keep AI agents portable and auditable.\n\nWhy it matters: Learning how enterprise systems handle failovers and policy rules helps us think beyond standalone models and prepare for real-world deployment.\n\nWhat I want to explore next: How OPA Rego rules are structured to maintain auditability for AI agents.\n\nWhich of these architecture patterns are you seeing most in production?\n\n#DataScience #EnterpriseAI #AIArchitecture",
+      "link": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+      "status": "pending"
     }
   }
 }
