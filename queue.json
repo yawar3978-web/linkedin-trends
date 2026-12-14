@@ -142,6 +142,24 @@
       "text": "How do platform teams move AI projects past the proof-of-concept stage?\n\nI recently read a guide on 6 enterprise AI architecture patterns built for production systems. It explains how LiteLLM failover handles system reliability, how MCP tool catalogs manage resources, and how OPA Rego rules enforce governance. Together, these components help platform teams keep AI agents portable and auditable.\n\nWhy it matters: Learning how enterprise systems handle failovers and policy rules helps us think beyond standalone models and prepare for real-world deployment.\n\nWhat I want to explore next: How OPA Rego rules are structured to maintain auditability for AI agents.\n\nWhich of these architecture patterns are you seeing most in production?\n\n#DataScience #EnterpriseAI #AIArchitecture",
       "link": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
       "status": "pending"
+    },
+    "1cf97713f4": {
+      "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "text": "An AI agent hit an 18-of-20 repeat loop without throwing a standard error.\n\nA recent post on Towards Data Science details 8 silent bugs uncovered while running qikly on gemini-3.5-flash-lite. The issues included an 18-of-20 repeat loop, a hung call, and leaked YAML criteria. Each of these failures was ultimately caught by adding a targeted check in the code.\n\nWhy it matters: Silent failures bypass basic exception handling, making explicit validation checks essential for building reliable data pipelines.\n\nWhat I want to explore next: How to write effective code checks that catch agent loops and hung calls early.\n\nHave you run into silent bugs like hung calls or leaked criteria in your work?\n\n#DataScience #AIAgents #SoftwareEngineering",
+      "link": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+      "status": "pending"
+    },
+    "f941f01308": {
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "text": "Can you run self-hosted AI agents without paying for hosting?\n\nA recent breakdown compared five self-hosted options: AnythingLLM, OpenClaw, n8n, Dify, and OpenHands. It details specific setup commands, free hosting options, and a plain reality check on what free tiers and free models can actually handle in practice.\n\nWhy it matters: Knowing the exact limits of free tiers helps us choose practical deployment strategies without hitting sudden resource caps.\n\nWhat I want to explore next: How setup commands and free hosting options compare across platforms like n8n and Dify.\n\nHave you tried deploying any of these five agents on a free tier yet?\n\n#DataScience #AIAgents #OpenSource",
+      "link": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+      "status": "pending"
+    },
+    "16799add52": {
+      "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "text": "How do you structure everything from raw documents to recorded human judgment calls for AI?\n\nA recent piece on Towards Data Science outlines a 5-level expertise layer designed to turn internal knowledge into an AI advantage. It structures this process across three distinct phases—encode, align, and compound—and defines a specific metric for each stage.\n\nWhy it matters: Learning how enterprise knowledge is structured gives us a clearer picture of how real-world AI systems move beyond basic document search.\n\nWhat I want to explore next: How each metric measures progress during the encode, align, and compound phases.\n\nHas your team tried structuring internal expert judgment for AI models?\n\n#DataScience #AI #MachineLearning",
+      "link": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+      "status": "pending"
     }
   }
 }
