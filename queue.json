@@ -160,6 +160,24 @@
       "text": "How do you structure everything from raw documents to recorded human judgment calls for AI?\n\nA recent piece on Towards Data Science outlines a 5-level expertise layer designed to turn internal knowledge into an AI advantage. It structures this process across three distinct phases—encode, align, and compound—and defines a specific metric for each stage.\n\nWhy it matters: Learning how enterprise knowledge is structured gives us a clearer picture of how real-world AI systems move beyond basic document search.\n\nWhat I want to explore next: How each metric measures progress during the encode, align, and compound phases.\n\nHas your team tried structuring internal expert judgment for AI models?\n\n#DataScience #AI #MachineLearning",
       "link": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
       "status": "pending"
+    },
+    "6da1a63e09": {
+      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+      "text": "Finding 7 free courses focused on practical AI engineering is a great resource for the holiday break.\n\nThe article highlights free options that cover AI agents, agentic RAG, and context engineering. It also includes learning paths for harness engineering, agent evaluation, LLM fine-tuning, and vision-language models.\n\nWhy it matters: Concepts like agent evaluation and harness engineering show how the field is expanding beyond simple models into full AI systems.\n\nWhat I want to explore next: I want to read through the material on LLM fine-tuning and vision-language models to understand how these specialized techniques work.\n\nAre you planning to study any of these topics over the break? 📚\n\n#DataScience #AIEngineering #MachineLearning",
+      "link": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+      "status": "pending"
+    },
+    "d048d4b152": {
+      "title": "12 New Python Libraries You Need to Try in 2027",
+      "text": "Are you keeping up with the tools coming to the Python ecosystem?\n\nA recent overview breaks down 12 new Python libraries to try in 2027. The roundup covers tools built for data science, machine learning, and AI development, alongside options for web scraping and automation.\n\nWhy it matters: Tracking new libraries across machine learning, automation, and data science helps us understand how daily workflows are evolving.\n\nWhat I want to explore next: Digging into the specific use cases for the new web scraping and AI development tools mentioned in the list.\n\nWhat recently released Python library has made the biggest difference in your daily work?\n\n#Python #DataScience #MachineLearning",
+      "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+      "status": "pending"
+    },
+    "38000b2b54": {
+      "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+      "text": "Only 8.4% of survey respondents consider their data to be production-ready.\n\nThat means the vast majority of data is definitely not ready for AI agents. An article I read outlines a 7-step process that data teams use to fix this, moving from data catalogs to evals. It details how teams add the context and guardrails required to prepare tables for AI applications.\n\nWhy it matters: Building reliable AI agents depends heavily on the quality of the underlying data, making data preparation and guardrails essential concepts to understand.\n\nWhat I want to explore next: How data catalogs specifically help structure context before setting up evals.\n\nHow does your team decide if a dataset is actually ready for AI?\n\n#DataScience #DataEngineering #ArtificialIntelligence",
+      "link": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+      "status": "pending"
     }
   },
   "last_warning": "2026-12-28"
